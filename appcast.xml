@@ -1,22 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Crumbs Updates</title>
-        <link>https://CaioSilveira63.github.io/Crumbs-Releases/appcast.xml</link>
-        <description>Most recent changes with links to updates.</description>
-        <language>en</language>
+        <title>Crumbs</title>
         <item>
-            <title>Version 1.0</title>
-            <sparkle:releaseNotesLink>
-                https://CaioSilveira63.github.io/Crumbs-Releases/release_notes.html
-            </sparkle:releaseNotesLink>
-            <pubDate>Sun, 26 Apr 2026 04:19:59 +0000</pubDate>
-            <enclosure url="https://github.com/CaioSilveira63/Crumbs-Releases/releases/download/v1.0/Crumbs.zip"
-                       sparkle:version="3"
-                       sparkle:shortVersionString="1.0"
-                       sparkle:edSignature="RErM5w2CYoBtFXPGCAmkMnjX0Rx3grhmW3Buh3VxgdWs7lSJnIAnQXzvYilgiCPyKS97qH81p5mKQwv64z7gCA=="
-                       length="7379218"
-                       type="application/octet-stream" />
+            <title>1.1.0</title>
+            <pubDate>Sat, 26 Dec 2026 19:47:03 +0000</pubDate>
+            <link>https://github.com/CaioSilveira63/Crumbs</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/CaioSilveira63/Crumbs/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>101</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/CaioSilveira63/Crumbs/releases/download/v1.1.0/Crumbs.dmg" length="3782499" type="application/octet-stream" sparkle:edSignature="mV+/gKkhxOKQkeYzKbMpCl2yizES0bM5ExozMvlSGQMejiAO7Yq7nDJ3TBuB9AyMqr6N4YTNMieMvVNbcaNWBw=="/>
         </item>
     </channel>
 </rss>
